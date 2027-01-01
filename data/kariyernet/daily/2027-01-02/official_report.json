@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "2027-01-01T22:55:56.723660+00:00",
+  "feeds": [
+    {
+      "company": "Ajax Systems",
+      "provider": "lever",
+      "status": "ok",
+      "count": 173
+    },
+    {
+      "company": "Insider One",
+      "provider": "lever",
+      "status": "ok",
+      "count": 105
+    },
+    {
+      "company": "Midas",
+      "provider": "lever",
+      "status": "ok",
+      "count": 19
+    }
+  ],
+  "valid_records": 297,
+  "errors": []
+}
